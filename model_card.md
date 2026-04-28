@@ -127,3 +127,21 @@ Prompts:
 Building this system made it clear to me that the saying "garbage in garbage out" is definitely true when it comes to user IO. The recommender can only be as good as the dataset, despite no machine learning. Straitforward arithmetic calculations is still a strong and simple way for content-based filtering to work. This did not change how I think about music recommendation apps because this is mostly the algorithm and core logic of how recommendations system should work.
 
 ---
+
+## 10. Responsible AI Reflection
+
+### What are the limitations or biases in your system?
+
+Genre carries the highest weight in the scoring formula, so a genre match almost guarantees a top result even if the mood and energy are wrong. Three songs in the catalog use moods like "romantic" and "peaceful" that the LLM never outputs, so those songs are silently harder to surface. The catalog is also synthetic and small, so niche requests will always return imperfect matches regardless of how accurate the scoring is.
+
+### Could your AI be misused, and how would you prevent that?
+
+A user could type instructions into the query box to try to manipulate the LLM, this is called prompt injection. The API key is stored in a `.env` file and blocked from git commits, but it could still be exposed if a developer is careless. Both risks are low for a music recommender, but they become serious if this pattern is used in a higher-stakes system.
+
+### What surprised you while testing the AI's reliability?
+
+The LLM reported high confidence (0.75–0.85) even for vague queries like "something that sounds like a Tuesday," which was unexpected. It was guessing rather than flagging uncertainty. It was also surprising to discover that the original unit tests all passed even though the code they were testing was full of unfinished placeholder methods. That showed that passing tests are not the same as working code.
+
+### Collaboration with AI during this project
+
+Claude was used throughout this project to help design the system architecture, write the scoring engine, expand the song catalog, and build the evaluation scripts. One helpful suggestion was splitting the AI layer into two separate calls, one to extract preferences and one to explain results. This made each step easier to test and debug independently. One flawed suggestion was generating a test file that imported from an unfinished class, producing tests that always passed but never actually checked whether the scoring logic was correct.
