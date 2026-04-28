@@ -5,7 +5,7 @@ Runs 5 stress-test profiles designed to expose unexpected scoring behaviour,
 then prints the top-5 results for each.
 """
 
-from recommender import load_songs, recommend_songs
+from .recommender import load_songs, recommend_songs
 
 PROFILES = [
     {
