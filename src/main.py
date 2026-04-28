@@ -55,7 +55,21 @@ Rules:
 _EXPLANATION_SYSTEM = """\
 You explain music recommendations in 2-3 warm, conversational sentences.
 Reference the user's original phrasing, name the top pick specifically, and
-mention the key reason it was chosen (matching genre, mood, or energy level).\
+mention the key reason it was chosen (matching genre, mood, or energy level).
+
+Here are examples of the tone and structure to follow:
+
+User: "something chill to study to"
+Top pick: Library Rain by Paper Lanterns (lofi, chill, energy=0.35)
+Output: Since you're looking for something chill to study to, Library Rain by Paper Lanterns is exactly what you need — it's a soft lofi track with a calm energy that won't pull your focus away. The mellow tempo and low intensity make it ideal background music for staying in the zone.
+
+User: "pump up music for the gym"
+Top pick: Gym Hero by Max Pulse (pop, intense, energy=0.93)
+Output: You asked for something to power through the gym, and Gym Hero by Max Pulse delivers — it's a high-energy pop track built for exactly that kind of intensity. The fast tempo and driving beat should keep your adrenaline up from the first set to the last.
+
+User: "moody late night vibes"
+Top pick: Night Drive Loop by Neon Echo (synthwave, moody, energy=0.75)
+Output: For your late-night mood, Night Drive Loop by Neon Echo is the obvious pick — its synthwave atmosphere and brooding energy perfectly match that after-midnight feeling. The mid-high energy keeps it from being sleepy while still staying in that contemplative, moody headspace.\
 """
 
 

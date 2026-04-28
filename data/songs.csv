@@ -49,3 +49,53 @@ id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
 48,Porch Light,Hank Hollow,country,nostalgic,0.54,86,0.66,0.60,0.82
 49,Last Ember,Vera Lane,soul,melancholic,0.42,72,0.34,0.50,0.65
 50,Wildwood Walking,The Wren Sisters,folk,relaxed,0.33,72,0.64,0.42,0.94
+51,Daydream Boulevard,Gloss Pink,pop,happy,0.65,112,0.88,0.78,0.45
+52,Crown High,Street Cipher,pop,confident,0.72,120,0.76,0.82,0.20
+53,Rewind Summer,Marble Sky,pop,nostalgic,0.55,106,0.65,0.70,0.55
+54,Afternoon Haze,Paper Lanterns,lofi,relaxed,0.30,68,0.72,0.50,0.88
+55,Broken Record,LoRoom,lofi,sad,0.28,65,0.25,0.44,0.82
+56,Voltage Riot,Voltline,rock,energetic,0.88,158,0.68,0.76,0.08
+57,Highway Ghost,Rust and Gold,rock,nostalgic,0.62,118,0.55,0.65,0.42
+58,Glass Pavement,Drift Current,rock,sad,0.58,110,0.32,0.60,0.35
+59,Morning Veil,Orbit Bloom,ambient,relaxed,0.22,55,0.78,0.36,0.90
+60,Static Winter,Hollow Bloom,ambient,anxious,0.45,72,0.28,0.40,0.60
+61,After Hours Gold,The Velveteers,jazz,confident,0.62,98,0.70,0.72,0.85
+62,Blue Dusk,Slow Stereo,jazz,sad,0.38,80,0.30,0.48,0.88
+63,Chrome Victory,Signal Void,synthwave,confident,0.82,130,0.72,0.84,0.05
+64,Digital Sorrow,Signal Void,synthwave,anxious,0.78,118,0.35,0.70,0.04
+65,Faded Polaroid,Indigo Parade,indie pop,nostalgic,0.58,108,0.62,0.65,0.52
+66,Soft Collapse,Marble Sky,indie pop,melancholic,0.45,96,0.38,0.54,0.62
+67,Sun Through Glass,Gloss Pink,indie pop,happy,0.70,126,0.85,0.80,0.28
+68,Block Memory,Street Cipher,hip-hop,nostalgic,0.65,92,0.58,0.74,0.12
+69,Grey Pages,Drift Current,hip-hop,sad,0.52,84,0.32,0.65,0.18
+70,Slow Lane,Street Cipher,hip-hop,relaxed,0.55,80,0.68,0.70,0.15
+71,Broken Signal,Mira Sol,r&b,sad,0.48,78,0.28,0.58,0.42
+72,Golden Frequency,Mira Sol,r&b,happy,0.72,102,0.88,0.82,0.22
+73,Still Study,Clara Voss,classical,focused,0.35,72,0.55,0.28,0.98
+74,November Strings,Clara Voss,classical,melancholic,0.30,60,0.28,0.24,0.97
+75,Absolute Zero,Fracture Point,metal,energetic,0.98,178,0.45,0.62,0.02
+76,Doom Bloom,Hollow Bloom,metal,moody,0.72,118,0.35,0.52,0.15
+77,Dust and Crying,Hank Hollow,country,sad,0.42,78,0.35,0.55,0.82
+78,Red Dirt Storm,Rust and Gold,country,energetic,0.78,136,0.80,0.76,0.55
+79,Porch Swing,Hank Hollow,country,relaxed,0.38,72,0.70,0.56,0.88
+80,Shadow Protocol,Digital Surge,edm,moody,0.82,132,0.42,0.85,0.02
+81,Apex Run,Digital Surge,edm,confident,0.90,144,0.75,0.92,0.03
+82,Pressure Grid,Neural Drift,edm,anxious,0.93,150,0.38,0.88,0.01
+83,Wildflower Dance,The Wren Sisters,folk,happy,0.45,80,0.82,0.60,0.92
+84,River Dark,The Wren Sisters,folk,sad,0.28,66,0.30,0.38,0.96
+85,Island Sunday,Coral Riddim,reggae,happy,0.62,80,0.90,0.78,0.48
+86,Low Tide,Coral Riddim,reggae,relaxed,0.45,70,0.78,0.66,0.65
+87,Roots and Rise,Coral Riddim,reggae,confident,0.68,84,0.82,0.80,0.38
+88,Sunday Testimony,Vera Lane,soul,happy,0.65,94,0.88,0.78,0.45
+89,Memory Keeper,Vera Lane,soul,nostalgic,0.52,86,0.62,0.64,0.55
+90,Rush Hour,Neural Drift,drum and bass,focused,0.90,170,0.55,0.82,0.03
+91,Fire Grid,Neural Drift,drum and bass,energetic,0.95,182,0.68,0.88,0.02
+92,Tension Haze,LoRoom,lofi,anxious,0.48,76,0.35,0.52,0.72
+93,Sunlit Void,Orbit Bloom,ambient,happy,0.32,58,0.85,0.38,0.88
+94,Midnight Bossa,The Velveteers,jazz,energetic,0.72,110,0.82,0.80,0.65
+95,Gravel Road Song,Drift Current,rock,relaxed,0.55,100,0.65,0.58,0.62
+96,Epic Horizons,Clara Voss,classical,energetic,0.68,88,0.72,0.40,0.96
+97,Neon Requiem,Signal Void,synthwave,sad,0.62,108,0.28,0.65,0.05
+98,Gold Standard,Indigo Parade,indie pop,confident,0.74,128,0.78,0.82,0.32
+99,Lantern Road,The Wren Sisters,folk,focused,0.35,74,0.60,0.44,0.90
+100,Velvet Rewind,Mira Sol,r&b,nostalgic,0.58,88,0.65,0.72,0.38

@@ -18,7 +18,7 @@ flowchart TD
     end
 
     subgraph ENGINE["SCORING ENGINE"]
-        C[(Song Catalog\nsongs.csv — 20 songs)]
+        C[(Song Catalog\nsongs.csv — 100 songs)]
         D[Score each song\nweighted rules per feature]
         E[Sort descending\nSlice top K]
         C --> D --> E
@@ -99,6 +99,18 @@ python -m src.eval
 
 ```bash
 pytest
+```
+
+### Run the Pipeline Evaluation Harness
+
+```bash
+python -m src.eval_pipeline
+```
+
+### Run the Few-Shot Comparison Demo
+
+```bash
+python -m src.demo_few_shot
 ```
 
 ---
@@ -196,6 +208,47 @@ No Latin songs exist in the catalog, so the +3.0 genre bonus never fires and the
 
 ---
 
+## Few-Shot Prompting: Baseline vs. Specialized Behavior
+
+`src/demo_few_shot.py` sends the same query and top-3 picks to three different system prompts and prints all three outputs so the differences are immediately visible.
+
+| Prompt variant | What changes | What you observe |
+|---|---|---|
+| **Baseline** | One-line instruction — "Recommend the top picks in a few sentences" | Generic phrasing; may not mention the user's words at all; structure varies run to run |
+| **Few-shot** | Same instruction + 3 labelled input/output examples showing the exact structure to follow | Consistently opens by echoing the query, names the top pick by title and artist, ends with a concrete reason tied to a specific feature |
+| **Constrained tone** | Few-shot examples rewritten in a hype DJ voice | Same factual content as few-shot but exclamation-heavy, all-caps emphasis, and a radically different register — proves the format and the style can be independently controlled |
+
+### Example output — query: `"something melancholic for a rainy afternoon"`
+
+**Baseline**
+```
+Here are the top music picks for you: Rain on Tape by Paper Lanterns is a
+lofi track that matches your mood. Fading Lamplight by The Wren Sisters is
+a folk track with a melancholic feel. Hollow Echo by Orbit Bloom is an
+ambient track with a melancholic atmosphere.
+```
+
+**Few-shot**
+```
+For a melancholic rainy afternoon, Rain on Tape by Paper Lanterns is your
+perfect companion — its lofi texture and low energy (0.32) create exactly
+the kind of quiet, reflective mood you're after. The soft tempo and
+introspective feel make it ideal for watching the rain without feeling
+overwhelmed by it.
+```
+
+**Constrained tone (hype DJ)**
+```
+YO, for the RAINY DAY FEELS we are going DEEP with Rain on Tape by Paper
+Lanterns — this lofi MASTERPIECE hits different when the clouds roll in!
+Low energy, pure melancholy, and Paper Lanterns absolutely NAILED the vibe
+you're chasing. Grab a blanket and FEEL every note!
+```
+
+The few-shot version is measurably more specific: it references the query phrase, includes the energy value as evidence, and builds to a concrete use-case image. The baseline produces a list with no narrative arc. The constrained tone version proves the content and the register are separate levers — the facts are identical to the few-shot version but the voice is completely different.
+
+---
+
 ## Design Decisions and Trade-offs
 
 | Decision | Why | Trade-off |
@@ -236,7 +289,7 @@ No Latin songs exist in the catalog, so the +3.0 genre bonus never fires and the
 
 ## Limitations
 
-- Catalog is limited to 50 synthetic songs — real-world utility requires hundreds at minimum
+- Catalog is limited to 100 synthetic songs — real-world utility requires thousands at minimum
 - Genre and mood matching is case-sensitive exact-string comparison with no semantic grouping
 - LLM extraction can hallucinate attribute values not present in the catalog
 - No personalization over time — user history and feedback are not stored or used

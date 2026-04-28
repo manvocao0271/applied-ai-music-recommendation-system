@@ -128,9 +128,9 @@ def test_no_match_still_returns_results():
 # load_songs — CSV integrity
 # ---------------------------------------------------------------------------
 
-def test_load_songs_returns_50_entries():
+def test_load_songs_returns_100_entries():
     songs = load_songs("data/songs.csv")
-    assert len(songs) == 50
+    assert len(songs) == 100
 
 def test_load_songs_numeric_fields_are_floats():
     songs = load_songs("data/songs.csv")
